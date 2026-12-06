@@ -5,7 +5,9 @@
   <img src="https://raw.githubusercontent.com/wasit-labs/wasit/main/docs/media/wasit-labs-logo-dark.svg" alt="Wasit Labs" width="320" />
 </picture>
 
-### The trust layer for Machine Payment.
+### The trust layer for machine payments.
+
+Independent payment verification for x402 and MPP on Stellar.
 
 Wasit Labs builds testing tools to make autonomous payments verifiable, transparent, and dependable.
 
